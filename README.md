@@ -1,4 +1,4 @@
-# Calculatrice
+# Calculatrice EXCUTION https://youtu.be/yhFiuKQJYQg
 
 Deux versions d'une calculatrice simple avec opérations de base, l'une en Tkinter, l'autre en PyQt5.
 
